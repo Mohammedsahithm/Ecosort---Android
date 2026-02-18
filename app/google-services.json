@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "99257957856",
+    "firebase_url": "https://ecosort-331ab-default-rtdb.firebaseio.com",
+    "project_id": "ecosort-331ab",
+    "storage_bucket": "ecosort-331ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99257957856:android:74d08899d8ef5cb3daff85",
+        "android_client_info": {
+          "package_name": "com.example.ecosort"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "99257957856-jaq6ja8af93kmrc08ebpa2e0ihvqqibs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecosort",
+            "certificate_hash": "7cb67df12974adca0250887c68c57bc1eabb8148"
+          }
+        },
+        {
+          "client_id": "99257957856-7jke06193p448k1jfn25itb1v6i3lnsq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB14KAdSv6TM7Bh2ir21Cwyrj9wKMDNX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "99257957856-7jke06193p448k1jfn25itb1v6i3lnsq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

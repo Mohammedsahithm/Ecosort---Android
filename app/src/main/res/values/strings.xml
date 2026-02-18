@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EcoSort</string>
+    <string name="google_maps_key">AIzaSyCAUXCVLY5P0VK_vCX5gP5nnla3_SqY_hA</string>
+    <string name="default_web_client_id">99257957856-jaq6ja8af93kmrc08ebpa2e0ihvqqibs.apps.googleusercontent.com</string>
+</resources>

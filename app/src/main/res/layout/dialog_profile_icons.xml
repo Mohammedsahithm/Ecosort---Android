@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Profile Icon"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+        <ImageView
+            android:id="@+id/icon1"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/black_lives_matter_11750363"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon2"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/black_man_11750350"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon3"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/man_4825015"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon4"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/man_4825038"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon5"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/podcast_7548687"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon6"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/black_woman_11750353"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon7"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/jewish_9097039"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon8"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/swimming_10418410"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:id="@+id/icon9"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/woman_4825112"
+            android:scaleType="centerCrop"/>
+    </GridLayout>
+</LinearLayout> 

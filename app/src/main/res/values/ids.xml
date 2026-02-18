@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="secondPlaceName" type="id"/>
+    <item name="secondPlacePoints" type="id"/>
+    <item name="thirdPlaceName" type="id"/>
+    <item name="thirdPlacePoints" type="id"/>
+</resources>
